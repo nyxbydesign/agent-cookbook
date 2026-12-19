@@ -42,6 +42,8 @@ Treat `~/.codex` as the installed runtime, even when legacy Git metadata is pres
 
 ## Write for the reader
 
+Before creating or changing a user interface, follow [UI coherence](ui.md). Use the project design guide and shared components; project OPS owns creating a missing guide with the user.
+
 Use concise functional UI labels and necessary helper text. Documentation explains actual behavior, configuration, procedures, and limitations. Keep task status, private preferences, approvals, and coordination records out of product text and public guidance. Comments explain lasting technical intent.
 
 ## Handoffs and continuity
