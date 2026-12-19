@@ -20,12 +20,13 @@
 !/transport/verify.md
 !/ops.md
 !/project-workflow.md
-!/android.md
-!/kicad.md
-!/blender.md
-!/browser.md
-!/freecad.md
-!/pfsense.md
+!/guides/
+!/guides/android.md
+!/guides/blender.md
+!/guides/browser.md
+!/guides/freecad.md
+!/guides/kicad.md
+!/guides/pfsense.md
 
 # Track complete skill packages, including their scripts, references, and assets.
 !/skills/

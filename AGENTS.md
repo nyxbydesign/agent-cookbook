@@ -56,10 +56,10 @@ Record reusable technical lessons in the applicable focused guide or skill as a 
 
 Read these only when their trigger applies:
 
-- Browser automation and provider settings: [browser.md](browser.md).
-- Android packaging and instrumentation: [android.md](android.md).
-- pfSense under Proxmox: [pfsense.md](pfsense.md).
-- FreeCAD automation: [freecad.md](freecad.md).
-- KiCad automation: [kicad.md](kicad.md).
-- Blender automation: [blender.md](blender.md).
+- Browser automation and provider settings: [browser.md](guides/browser.md).
+- Android packaging and instrumentation: [android.md](guides/android.md).
+- pfSense under Proxmox: [pfsense.md](guides/pfsense.md).
+- FreeCAD automation: [freecad.md](guides/freecad.md).
+- KiCad automation: [kicad.md](guides/kicad.md).
+- Blender automation: [blender.md](guides/blender.md).
 - Creating or updating a skill: its applicable skill instructions and validator. If the validator needs PyYAML, use an isolated runtime rather than changing global packages.

@@ -6,7 +6,7 @@ Reusable global agent guidance and complete skill packages, installed directly a
 - [project-workflow.md](project-workflow.md): feature branches, project ownership, and public/private guidance.
 - [commit.md](commit.md): commit titles, descriptions, and pre-commit testing.
 - [transport.md](transport.md): shell, SSH, HTTP, encoding, authentication, and retry practices.
-- [android.md](android.md): Android packaging and instrumentation requirements.
+- [Application guides](guides/): Android, Blender, browser automation, FreeCAD, KiCad, and pfSense.
 - `skills/`: complete skill packages with their scripts, references, and assets.
 
 The deny-all ignore policy admits only portable guidance and selected tools. Runtime configuration, sessions, memories, identities, credentials, approvals, routing records, logs, caches, and current operation evidence remain private and ignored.
