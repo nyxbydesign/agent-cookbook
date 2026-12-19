@@ -1,6 +1,6 @@
 # SSH and remote execution
 
-Use for SSH, guest execution, remote timeouts, command receipts and terminal-state recovery. Return to [Transport basics](transport.md).
+Use for SSH, guest execution, remote timeouts, command receipts and terminal-state recovery. Return to [Transport basics](../transport.md).
 
 ## Troubleshooting notes
 

@@ -1,6 +1,6 @@
 # Linux services and runtime operation
 
-Use for systemd, Linux service identity, package activation, isolation, recovery and health checks. Return to [Transport basics](transport.md).
+Use for systemd, Linux service identity, package activation, isolation, recovery and health checks. Return to [Transport basics](../transport.md).
 
 ## Troubleshooting notes
 

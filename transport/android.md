@@ -1,6 +1,6 @@
 # Android tooling and native verification
 
-Use for ADB, Gradle, emulators, instrumentation, Accessibility, rendering, and Android package custody. Return to [Transport basics](transport.md).
+Use for ADB, Gradle, emulators, instrumentation, Accessibility, rendering, and Android package custody. Return to [Transport basics](../transport.md).
 
 ## Troubleshooting notes
 

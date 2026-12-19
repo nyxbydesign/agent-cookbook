@@ -10,11 +10,11 @@ Read this page when work crosses a shell, SSH, HTTP, or data boundary. Start her
 
 ## On-demand references
 
-- [PowerShell and Windows shell](transport-powershell.md): Use for PowerShell, Windows quoting, native processes, file paths and byte streams.
-- [SSH and remote execution](transport-ssh.md): Use for SSH, guest execution, remote timeouts, command receipts and terminal-state recovery.
-- [HTTP, API and authentication](transport-api.md): Use for HTTP clients, API schemas, authentication, browser request boundaries and network transports.
-- [Parsing, encoding and artifact transfer](transport-data.md): Use for structured data, encoding, serialized records, source extraction, checksums and artifact transfer.
-- [Git, GitHub and CI](transport-git.md): Use for worktree and index checks, GitHub APIs and CI evidence. Commit messages live in commit.md.
-- [Android tooling and native verification](transport-android.md): Use for ADB, Gradle, emulators, instrumentation, Accessibility, rendering, and Android package custody.
-- [Linux services and runtime operation](transport-services.md): Use for systemd, Linux service identity, package activation, isolation, recovery and health checks.
-- [Toolchains, fixtures and diagnostic evidence](transport-verify.md): Use for language and build tooling, fixture validation, test outputs and bounded diagnostics.
+- [PowerShell and Windows shell](transport/powershell.md): Use for PowerShell, Windows quoting, native processes, file paths and byte streams.
+- [SSH and remote execution](transport/ssh.md): Use for SSH, guest execution, remote timeouts, command receipts and terminal-state recovery.
+- [HTTP, API and authentication](transport/api.md): Use for HTTP clients, API schemas, authentication, browser request boundaries and network transports.
+- [Parsing, encoding and artifact transfer](transport/data.md): Use for structured data, encoding, serialized records, source extraction, checksums and artifact transfer.
+- [Git, GitHub and CI](transport/git.md): Use for worktree and index checks, GitHub APIs and CI evidence. Commit messages live in commit.md.
+- [Android tooling and native verification](transport/android.md): Use for ADB, Gradle, emulators, instrumentation, Accessibility, rendering, and Android package custody.
+- [Linux services and runtime operation](transport/services.md): Use for systemd, Linux service identity, package activation, isolation, recovery and health checks.
+- [Toolchains, fixtures and diagnostic evidence](transport/verify.md): Use for language and build tooling, fixture validation, test outputs and bounded diagnostics.

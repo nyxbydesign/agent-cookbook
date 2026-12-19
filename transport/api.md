@@ -1,6 +1,6 @@
 # HTTP, API and authentication
 
-Use for HTTP clients, API schemas, authentication, browser request boundaries and network transports. Return to [Transport basics](transport.md).
+Use for HTTP clients, API schemas, authentication, browser request boundaries and network transports. Return to [Transport basics](../transport.md).
 
 Before using an authentication reload, import, migration, or refresh flag in a
 verification call, trace its complete credential read/write path. A flag named

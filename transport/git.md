@@ -1,6 +1,6 @@
 # Git, GitHub and CI
 
-Use for worktree and index checks, GitHub APIs and CI evidence. Commit messages live in commit.md. Return to [Transport basics](transport.md).
+Use for worktree and index checks, GitHub APIs and CI evidence. Commit messages live in commit.md. Return to [Transport basics](../transport.md).
 
 ## Troubleshooting notes
 

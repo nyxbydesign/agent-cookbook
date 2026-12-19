@@ -1,6 +1,6 @@
 # Parsing, encoding and artifact transfer
 
-Use for structured data, encoding, serialized records, source extraction, checksums and artifact transfer. Return to [Transport basics](transport.md).
+Use for structured data, encoding, serialized records, source extraction, checksums and artifact transfer. Return to [Transport basics](../transport.md).
 
 ## Troubleshooting notes
 

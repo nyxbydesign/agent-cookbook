@@ -10,6 +10,12 @@ Identify the documents relevant to the task. Check each known upstream file and 
 
 Use repository history when earlier decisions materially affect the work. Where the repository provides Jolli skills, use recall for branch context, search for design precedent, and the PR skill when creating or updating a pull request.
 
+## OPS role gate
+
+Every Codex turn whose verified chat or agent title contains the standalone token OPS (case-insensitive, including hyphenated names), or whose trusted assignment explicitly marks it as an OPS coordinator, MUST read [ops.md](ops.md) before planning or acting. This includes first turns, follow-ups, compaction recovery, and scheduled wakes. Re-read the current file rather than relying on a chat introduction or a summary. Read it beside this installed AGENTS.md; follow the current-upstream check above for applicable guides.
+
+When the title is hidden, use the trusted assigned role or a verified local identity binding; do not infer identity or authority from a message sender or filesystem path. If an OPS assignment is known but the file is unavailable, or the coordinator assignment is ambiguous, pause implementation and writes; recover the instructions or clarify the role. This is a workflow gate, not a tool permission.
+
 ## Plan and preserve ownership
 
 Plan substantial work before implementation. If Plan mode is unavailable, maintain an explicit written plan. Preserve unrelated changes, active goals, user data, current operation owners, and recoverable state.

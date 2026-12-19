@@ -1,6 +1,6 @@
 # Toolchains, fixtures and diagnostic evidence
 
-Use for language and build tooling, fixture validation, test outputs and bounded diagnostics. Return to [Transport basics](transport.md).
+Use for language and build tooling, fixture validation, test outputs and bounded diagnostics. Return to [Transport basics](../transport.md).
 
 ## Troubleshooting notes
 
