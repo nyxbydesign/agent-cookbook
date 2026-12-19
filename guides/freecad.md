@@ -1,6 +1,6 @@
 # Native FreeCAD Automation
 
-Use this guide for FreeCAD Python modeling, geometric verification, and manufacturing exports. General process, encoding, transport, and Git rules remain in [transport.md](./transport.md) and [commit.md](./commit.md).
+Use this guide for FreeCAD Python modeling, geometric verification, and manufacturing exports. General process, encoding, transport, and Git rules remain in [transport.md](../transport.md) and [commit.md](../commit.md).
 
 ## Runtime and source preservation
 
