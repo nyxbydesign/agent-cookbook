@@ -14,6 +14,8 @@ A straightforward change needs no body if the title tells the whole story. Other
 
 ## Testing
 
+Use [minimal testing](testing.md) to choose checks and decide when to stop.
+
 - Run the smallest checks that exercise the changed behavior and its realistic risks. For documentation, check the diff, formatting, and referenced links. For behavior changes, run the focused tests that cover the normal use and relevant regression. Expand to integration tests or broader suites when the change crosses boundaries, alters a shared contract, or the project requires them.
 - Make sure the tested code matches what will be committed. If unstaged or generated files can change the result, validate the staged snapshot. Reuse passing evidence only when the relevant inputs and environment are unchanged.
 - Complete applicable pre-commit checks before committing. Do not bypass repository gates or present a failure, skipped check, or unavailable environment as a pass. Record what you ran and what could not be verified; follow the repository’s rules for a work-in-progress commit.
