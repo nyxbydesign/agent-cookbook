@@ -4,7 +4,7 @@ Reusable global agent guidance and complete skill packages, installed directly a
 
 - [AGENTS.md](AGENTS.md): entry point and conditional references.
 - [project-workflow.md](project-workflow.md): feature branches, project ownership, and public/private guidance.
-- [commit.md](commit.md): validation, checkpoints, commits, pushes, and deployment evidence.
+- [commit.md](commit.md): commit titles, descriptions, and pre-commit testing.
 - [transport.md](transport.md): shell, SSH, HTTP, encoding, authentication, and retry practices.
 - [android.md](android.md): Android packaging and instrumentation requirements.
 - `skills/`: complete skill packages with their scripts, references, and assets.
