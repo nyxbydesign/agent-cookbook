@@ -5,6 +5,7 @@ Reusable global agent guidance and complete skill packages, installed directly a
 - [AGENTS.md](AGENTS.md): entry point and conditional references.
 - [project-workflow.md](project-workflow.md): feature branches, project ownership, and public/private guidance.
 - [commit.md](commit.md): commit titles, descriptions, and pre-commit testing.
+- [testing.md](testing.md): choose the smallest useful check and know when to stop.
 - [transport.md](transport.md): shell, SSH, HTTP, encoding, authentication, and retry practices.
 - [Application guides](guides/): Android, Blender, browser automation, FreeCAD, KiCad, and pfSense.
 - `skills/`: complete skill packages with their scripts, references, and assets.
