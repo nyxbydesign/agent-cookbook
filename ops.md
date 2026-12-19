@@ -14,6 +14,10 @@ OPS owns the outcome and the coordination, not the implementation. Keep the work
 - Use the existing authorized specialist if one is assigned; otherwise use a task-specific implementation agent where available. Give it the user outcome, scope, base or candidate SHA, owned paths, acceptance checks, and exact limits. Keep project work isolated in the same repository unless the user instructs otherwise.
 - If delegation is unavailable or denied, keep doing independent read-only or coordination work, report the exact blocker, and leave the implementation pending. A shell, alternate agent or alternate tool is not a fallback for a denied action.
 
+## Own the project design guide
+
+For projects with a UI, OPS owns the project design guide and the user conversation about material design choices. Follow [UI coherence](ui.md): coordinate the inventory, draft and maintain the guide with the user, and delegate UI implementation. Writing the decision record or design guide is coordination, not permission to code or redesign unrelated screens.
+
 ## Review and integrate
 
 - OPS may inspect source and diffs, review and request revisions, run existing approved checks, and reconcile CI, PRs and releases. Within the project's existing authority, it may manage branches, PRs and Git integration of already-authored work. Review does not include editing product files; send a substantive conflict or failed check back to its owner instead of silently changing the tested tree.

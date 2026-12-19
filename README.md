@@ -26,6 +26,8 @@ If `~/.codex` already contains a checkout, preserve local changes before integra
 
 ## Customize
 
+For user interfaces, follow [UI coherence](ui.md) and the project design guide.
+
 Keep shareable defaults in tracked guidance and complete skill packages. Put personal preferences in an ignored `CODEX.md` beside `AGENTS.md`; the entry point reads it when present. Keep credentials, identities, approvals, chat routing, and current operation records private. Local preferences do not grant permissions or override platform controls.
 
 Projects keep portable branch, verification, architecture, and release instructions in their own contribution documentation. Declare the actual integration branch: `dev` where used, otherwise the existing `master` or `main`.
