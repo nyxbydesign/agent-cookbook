@@ -28,7 +28,7 @@ Repository guidance describes workflow; it does not grant access or replace curr
 
 Choose the smallest effective action and verification step that can resolve or disprove the current hypothesis. Assess impact, reversibility, and failure signals before acting. Fail fast: after an unexplained failure, or when a retry repeats the same failure or increases cumulative risk, pause the risky step, inspect the actual state, and preserve completed progress. Recover or continue safely when the evidence supports it. Abort, roll back, or seek approval only when continuing would be unsafe, unauthorized, or genuinely unreconcilable. Do not widen the action, retry loop, polling, or test surface merely to obtain a success signal.
 
-Follow [minimal testing](testing.md). Choose the smallest check that can catch the likely failure, reuse applicable evidence, and stop once the evidence and required gates are sufficient. Add checks only for a distinct, material risk.
+Follow [minimal testing](testing.md). Run routine, reversible work directly when its result is self-verifying. Otherwise choose the smallest useful check, reuse applicable evidence, and stop when required gates are satisfied. Add checks only for a distinct, material risk.
 
 Treat specialized recovery and platform rules as conditional guidance. Read and apply the relevant rule only when its stated trigger is present; do not execute every example, platform check, or failure-recovery procedure as a default checklist. Required branch protections and canonical CI remain authoritative.
 

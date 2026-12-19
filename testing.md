@@ -9,6 +9,12 @@ The goal is useful evidence, not the largest possible test suite. For low-risk, 
 3. **Stop when the evidence is sufficient and required gates are satisfied.** Before adding a check, be able to say what distinct failure it catches and what you would do differently if it failed. If you cannot, skip it. Prefer one decisive check over several indirect ones; do not build a harness or test your tests for a one-off check. Add or test shared verification tooling only when its own behavior changed or a demonstrated failure could make its results wrong.
 4. Reuse passing evidence for the same candidate, dependencies, configuration, environment, and behavior. Agent handoffs, resumed turns, and status requests do not invalidate that evidence. Leave required CI to its normal gate rather than duplicating it locally unless a local result will change the next action.
 
+## For routine work, run the command
+
+Not every action needs a separate test. For a known, authorized, reversible update, use the tool's normal update command directly. A successful command with output that already establishes the requested result is enough. If it does not, make one cheap readback (for example, check the installed version). Do not build a parallel migration, bit-for-bit comparison, custom test harness, or automatic rollback just because a routine update might fail.
+
+If it fails, stop that command, keep the useful error, and check what actually changed. Fix the specific problem and continue from the failed step once the state is known. Do not blanket-revert partial progress. Use the existing recovery path if recovery is needed. Use a more careful procedure only for a concrete risk such as an irreversible migration, material downtime, required integrity verification, or a required approval or recovery step.
+
 ## Fail fast, then recover
 
 On failure, capture the first useful error and distinguish a problem in the change from a broken test, fixture, or environment. Fix the specific cause or roll back the reversible change; rerun the affected check, not everything. Do not repeat the same unexplained failure or add speculative checks around it. Broaden coverage only if the failure reveals wider impact, a shared contract changed, the prior evidence no longer applies, or the project requires it.
